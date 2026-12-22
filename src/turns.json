@@ -1,0 +1,282 @@
+[
+  {
+    "scene": "gallery",
+    "turn": 1,
+    "question": "Which building houses the North Gallery?",
+    "recognized": "Which building houses the North Gallery?",
+    "generated": "It's in the old post office on King Street.",
+    "expected": "old post office",
+    "result": "In time",
+    "comment": "",
+    "ms": {
+      "livekit": 340.0,
+      "pipecat": 322.333
+    }
+  },
+  {
+    "scene": "gallery",
+    "turn": 2,
+    "question": "And what street would I look for?",
+    "recognized": "And what street would I look for?",
+    "generated": "Look for King Street.",
+    "expected": "King Street",
+    "result": "In time",
+    "comment": "",
+    "ms": {
+      "livekit": 320.333,
+      "pipecat": 324.333
+    }
+  },
+  {
+    "scene": "gallery",
+    "turn": 3,
+    "question": "Is there an admission charge for adults?",
+    "recognized": "Is there an admission charge for adults?",
+    "generated": "It's free for everyone.",
+    "expected": "free",
+    "result": "In time",
+    "comment": "",
+    "ms": {
+      "livekit": 334.0,
+      "pipecat": 310.0
+    }
+  },
+  {
+    "scene": "gallery",
+    "turn": 4,
+    "question": "How much is an audio guide?",
+    "recognized": "How much is an audio guide?",
+    "generated": "It costs three dollars.",
+    "expected": "three dollars",
+    "result": "In time",
+    "comment": "",
+    "ms": {
+      "livekit": 327.667,
+      "pipecat": 325.0
+    }
+  },
+  {
+    "scene": "gallery",
+    "turn": 5,
+    "question": "How early can I visit in the morning?",
+    "recognized": "How early can I visit in the morning?",
+    "generated": "The doors open at eleven.",
+    "expected": "11 am",
+    "result": "In time",
+    "comment": "",
+    "ms": {
+      "livekit": 347.333,
+      "pipecat": 330.0
+    }
+  },
+  {
+    "scene": "gallery",
+    "turn": 6,
+    "question": "When do the doors close on Friday?",
+    "recognized": "When do the doors close on Friday?",
+    "generated": "At seven.",
+    "expected": "7 pm",
+    "result": "In time",
+    "comment": "",
+    "ms": {
+      "livekit": 342.0,
+      "pipecat": 331.667
+    }
+  },
+  {
+    "scene": "gallery",
+    "turn": 7,
+    "question": "Sorry, I meant Thursday. What time do you close then?",
+    "recognized": "Sorry, I meant Thursday. What time do you close then?",
+    "generated": "At four.",
+    "expected": "4 pm on Thursday, wait for the full correction",
+    "result": "In time",
+    "comment": "",
+    "ms": {
+      "livekit": 324.333,
+      "pipecat": 336.333
+    }
+  },
+  {
+    "scene": "gallery",
+    "turn": 8,
+    "question": "Where should I leave my backpack?",
+    "recognized": "Where should I leave my backpack?",
+    "generated": "Leave it in the cloakroom.",
+    "expected": "cloakroom",
+    "result": "In time",
+    "comment": "",
+    "ms": {
+      "livekit": 329.333,
+      "pipecat": 314.0
+    }
+  },
+  {
+    "scene": "gallery",
+    "turn": 9,
+    "question": "How do I find the sculpture garden?",
+    "recognized": "How do I find the sculpture garden?",
+    "generated": "It's behind the main building.",
+    "expected": "behind the main building",
+    "result": "In time",
+    "comment": "",
+    "ms": {
+      "livekit": 329.333,
+      "pipecat": 321.333
+    }
+  },
+  {
+    "scene": "gallery",
+    "turn": 10,
+    "question": "Can I park my car at the gallery?",
+    "recognized": "Can I park my car at the gallery?",
+    "generated": "There is no parking on site.",
+    "expected": "no parking on site",
+    "result": "In time",
+    "comment": "",
+    "ms": {
+      "livekit": 324.667,
+      "pipecat": 333.333
+    }
+  },
+  {
+    "scene": "aquarium",
+    "turn": 1,
+    "question": "What landmark is opposite the Bay Aquarium?",
+    "recognized": "What landmark is opposite the Bay Aquarium?",
+    "generated": "The ferry terminal is opposite the aquarium.",
+    "expected": "ferry terminal",
+    "result": "In time",
+    "comment": "",
+    "ms": {
+      "livekit": 309.333,
+      "pipecat": 329.667
+    }
+  },
+  {
+    "scene": "aquarium",
+    "turn": 2,
+    "question": "When can visitors first come in?",
+    "recognized": "When can visitors first come in?",
+    "generated": "The last entry is at four in the afternoon.",
+    "expected": "9 am",
+    "result": "Content miss",
+    "comment": "The caller asked when the doors open. The agent gave the last admission time instead.",
+    "ms": {
+      "livekit": 323.667,
+      "pipecat": 332.333
+    }
+  },
+  {
+    "scene": "aquarium",
+    "turn": 3,
+    "question": "What is the latest time they let people in?",
+    "recognized": "What is the latest time they let people in?",
+    "generated": "The last entry is at four in the afternoon.",
+    "expected": "4 pm last entry",
+    "result": "In time",
+    "comment": "",
+    "ms": {
+      "livekit": 343.333,
+      "pipecat": 334.667
+    }
+  },
+  {
+    "scene": "aquarium",
+    "turn": 4,
+    "question": "What time does the aquarium actually close?",
+    "recognized": "What time does the aquarium actually close?",
+    "generated": "The aquarium closes at five.",
+    "expected": "5 pm",
+    "result": "In time",
+    "comment": "",
+    "ms": {
+      "livekit": 322.667,
+      "pipecat": 331.667
+    }
+  },
+  {
+    "scene": "aquarium",
+    "turn": 5,
+    "question": "When will the penguins be fed?",
+    "recognized": "When will the pen winds be fed?",
+    "generated": "The feeding starts at noon.",
+    "expected": "noon",
+    "result": "In time",
+    "comment": "",
+    "ms": {
+      "livekit": 337.333,
+      "pipecat": 323.333
+    }
+  },
+  {
+    "scene": "aquarium",
+    "turn": 6,
+    "question": "Which hall should we go to for that?",
+    "recognized": "Which hall should we go to for that?",
+    "generated": "Go to the blue hall.",
+    "expected": "blue hall",
+    "result": "In time",
+    "comment": "",
+    "ms": {
+      "livekit": 318.0,
+      "pipecat": 322.333
+    }
+  },
+  {
+    "scene": "aquarium",
+    "turn": 7,
+    "question": "How much is a pass for an adult?",
+    "recognized": "How much is a pass for an adult?",
+    "generated": "Twelve dollars.",
+    "expected": "twelve dollars",
+    "result": "In time",
+    "comment": "",
+    "ms": {
+      "livekit": 370.667,
+      "pipecat": 394.333
+    }
+  },
+  {
+    "scene": "aquarium",
+    "turn": 8,
+    "question": "Does my four year old need to pay?",
+    "recognized": "Does my four year old need to pay?",
+    "generated": "Children under five enter free.",
+    "expected": "free for a four year old",
+    "result": "In time",
+    "comment": "",
+    "ms": {
+      "livekit": 326.333,
+      "pipecat": 327.333
+    }
+  },
+  {
+    "scene": "aquarium",
+    "turn": 9,
+    "question": "Are we allowed to record a video of the fish?",
+    "recognized": "Are we allowed to record a video of the fish?",
+    "generated": "Video recording is prohibited.",
+    "expected": "no video recording",
+    "result": "In time",
+    "comment": "",
+    "ms": {
+      "livekit": 329.667,
+      "pipecat": 312.0
+    }
+  },
+  {
+    "scene": "aquarium",
+    "turn": 10,
+    "question": "Where can I buy a souvenir on the way out?",
+    "recognized": "Where can I buy a souvenir on the way out?",
+    "generated": "The gift shop is near the exit.",
+    "expected": "gift shop near the exit",
+    "result": "In time",
+    "comment": "",
+    "ms": {
+      "livekit": 325.667,
+      "pipecat": 329.0
+    }
+  }
+]

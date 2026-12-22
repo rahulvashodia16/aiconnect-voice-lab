@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Inspect 40 voice agent replies with AI Connect. Compare LiveKit and Pipecat latency against what callers actually asked."
+    />
+    <title>Voice Lab · AI Connect benchmark explorer</title>
+    <link rel="icon" href="./signal.svg" />
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand"><img src="./signal.svg" alt="" width="36" height="36" />Voice Lab</div>
+      <nav>
+        <a href="#method">Method</a
+        ><a href="https://github.com/rahulvashodia16/aiconnect-voice-lab">GitHub ↗</a>
+      </nav>
+    </header>
+    <main>
+      <section class="summary">
+        <div class="headline">
+          <div>
+            <div class="eyebrow">Voice agent benchmark</div>
+            <h1>Time to first reply</h1>
+          </div>
+          <label
+            >Deadline
+            <select id="deadline">
+              <option value="500">500 ms</option>
+              <option value="350">350 ms</option>
+              <option value="330">330 ms</option>
+              <option value="320">320 ms</option>
+            </select></label
+          >
+        </div>
+        <div class="metrics" aria-live="polite">
+          <div><span>Correct &amp; on time</span><strong class="highlight" id="useful"></strong></div>
+          <div><span>On time</span><strong id="fast"></strong></div>
+          <div><span>Median</span><strong id="median"></strong></div>
+          <div><span>95th percentile</span><strong id="p95"></strong></div>
+        </div>
+        <div class="legend">
+          <span><i></i>LiveKit</span><span><i></i>Pipecat</span><span><b>×</b>Wrong answer</span>
+        </div>
+        <div class="chart">
+          <div class="axis" aria-hidden="true"><span>400</span><span>350</span><span>300</span></div>
+          <div id="plot" role="group" aria-label="Select a question to inspect the two responses"></div>
+          <div class="groups"><span>Gallery</span><span>Aquarium</span></div>
+        </div>
+      </section>
+      <div class="panels">
+        <section class="detail" aria-label="Question details">
+          <div class="row">
+            <h2 id="pair"></h2>
+            <div class="arrows">
+              <button id="prev" aria-label="Previous question">←</button
+              ><button id="next" aria-label="Next question">→</button>
+            </div>
+          </div>
+          <div aria-live="polite">
+            <p id="question"></p>
+            <dl>
+              <dt>Heard</dt>
+              <dd id="heard"></dd>
+              <dt>Both said</dt>
+              <dd id="said"></dd>
+              <dt>Expected</dt>
+              <dd id="expected"></dd>
+            </dl>
+            <div id="times"></div>
+          </div>
+        </section>
+        <section class="analysis" aria-labelledby="analysis-heading">
+          <div class="row">
+            <h2 id="analysis-heading">Analyze with AI Connect</h2>
+            <span class="badge" id="mode">Local</span>
+          </div>
+          <p class="muted" id="help">
+            Replay the SDK tool call locally with a scripted response. No account needed.
+          </p>
+          <div id="wallet" hidden>
+            <p id="status" role="status"></p>
+            <a id="install" target="_blank" rel="noopener" hidden>Get AI Wallet ↗</a>
+            <button id="connect" hidden>Connect wallet</button>
+            <form hidden>
+              <label for="ask">Question for your AI</label>
+              <textarea rows="2" required maxlength="320" id="ask">
+Did both agents answer correctly and in time? Explain the difference.</textarea>
+              <button class="primary">Ask my AI ↗</button>
+            </form>
+          </div>
+          <div class="actions">
+            <button class="primary" id="run">Run local replay ▶</button
+            ><button id="toggle">Use my AI</button><button id="stop" hidden>Stop</button>
+          </div>
+          <p id="trace" role="status"></p>
+          <p id="output" aria-live="polite"></p>
+          <details>
+            <summary>Inspect tool data</summary>
+            <pre id="data"></pre>
+          </details>
+        </section>
+      </div>
+      <footer id="method">
+        <strong>How to read this</strong>
+        <p>
+          Two synthetic callers asked 20 questions on one Mac. Each framework answered each question
+          once. Time runs from the end of speech to the first audible reply. Select any pair of bars to
+          check what the caller heard. A reply has to start strictly before the deadline and match the
+          expected fact to count.
+        </p>
+        <a
+          href="https://github.com/rahulvashodia16/voice-latency/blob/b38f2dba94f033d78f63a5d1fe901b0d8839a230/results/interview/turns.csv"
+          >Original measurements ↗</a
+        >
+      </footer>
+    </main>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
