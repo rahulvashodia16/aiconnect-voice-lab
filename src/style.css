@@ -350,8 +350,10 @@ dd {
 #output {
   font-size: 15px;
   margin: 14px 0;
-  white-space: pre-wrap;
   overflow-wrap: anywhere;
+}
+#output {
+  white-space: pre-wrap;
 }
 .primary {
   background: var(--ink);

@@ -2,7 +2,7 @@
 
 [Try the demo](https://rahulvashodia16.github.io/aiconnect-voice-lab/) · [Test runs](https://github.com/rahulvashodia16/aiconnect-voice-lab/actions/workflows/verify.yml) · [Public benchmark](https://github.com/rahulvashodia16/voice-latency/tree/b38f2dba94f033d78f63a5d1fe901b0d8839a230/results/interview)
 
-A caller asked when the aquarium opens. LiveKit and Pipecat both heard the question correctly. Within 333 ms, both answered with the last admission time. A latency dashboard alone gives both replies a pass.
+A caller asked when the aquarium opens. LiveKit and Pipecat both heard the question correctly. Both started answering within 333 ms and gave the last admission time. A latency dashboard alone gives both replies a pass.
 
 Voice Lab lets you inspect the transcript, the expected fact and both timings. I used [TensorPass AI Connect](https://github.com/tensorpass/aiconnect) to make the same evidence available to a visitor’s own AI.
 
